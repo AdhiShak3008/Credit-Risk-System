@@ -1,4 +1,4 @@
-# Credit Risk Scoring System
+# Credit Risk Analysis System
 
 ## Overview
 
